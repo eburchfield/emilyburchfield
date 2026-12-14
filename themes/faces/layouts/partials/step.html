@@ -11,8 +11,8 @@
   </div>
   <div class="step-text">
     <p class="eyebrow">{{ .Params.step }}</p>
-    <h3>{{ .Params.question }}</h3>
+    <h3><a href="{{ .RelPermalink }}">{{ .Params.question }}</a></h3>
     <p>{{ .Params.summary }}</p>
-    <a href="{{ .RelPermalink }}">{{ .Title }} →</a>
+    {{ with .Params.project }}<p class="step-project"><span>{{ . }}</span><a href="{{ $.Params.project_url }}">{{ $.Params.project_cta }} ↗</a></p>{{ end }}
   </div>
 </div>

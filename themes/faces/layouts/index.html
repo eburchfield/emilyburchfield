@@ -50,14 +50,13 @@
     </div>
     {{ end }}
     <div class="split-side">
-      <h2>New papers</h2>
-      {{ with site.GetPage "/publication" }}
-        {{ $items := findRE `(?s)<li>.*?</li>` .Content 4 }}
-        <ul class="paper-list">
-          {{ range $items }}{{ . | replaceRE `^<li>|</li>$` "" | printf "<li>%s</li>" | safeHTML }}{{ end }}
-        </ul>
-        <p style="margin-top: 28px"><a href="{{ .RelPermalink }}">All publications →</a></p>
-      {{ end }}
+      <h2>{{ .Params.news_title }}</h2>
+      <ul class="news-list">
+        {{ range .Params.news }}
+        <li><p class="news-kind">{{ .kind }} · {{ .date }}</p><a href="{{ .url }}">{{ .title }}</a><p>{{ .note }}</p></li>
+        {{ end }}
+      </ul>
+      <p style="margin-top: 28px"><a href="{{ "publication/" | relURL }}">All publications →</a></p>
     </div>
   </div>
 </section>

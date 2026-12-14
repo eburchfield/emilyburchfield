@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{ partial "page-head.html" . }}
 <div class="wrap">
-  <article class="prose">
+  <article class="prose{{ with .Params.prose_class }} {{ . }}{{ end }}">
     {{ with .Resources.GetMatch "featured.*" }}{{ $img := .Resize "1400x q82" }}<img src="{{ $img.RelPermalink }}" alt="" style="width: 100%; margin-bottom: 8px">{{ end }}
     {{ .Content }}
     {{ $kids := .Pages }}

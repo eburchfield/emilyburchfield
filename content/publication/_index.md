@@ -42,6 +42,9 @@ description: "Peer-reviewed papers by the FACES Research Group at Emory Universi
 * Burchfield, E., Gilligan, J. (2016). [Dynamics of individual and collective agricultural adaptation to water scarcity](https://ssrn.com/abstract=2807452). _Winter Simulation Conference 2016 Proceedings_.
 * Gunda, T., Benneyworth, L., Burchfield, E. (2015). [Exploring water indices and associated parameters: a case study approach](https://doi.org/10.2166/wp.2014.022). _Water Policy_, 17(1), 98-111.
 
-## Other outputs
+## Reports, tools and data
 
+* Munden-Dixon, K., Burchfield, E. (2026). [Growing Together: Priorities for action from Georgia's farm and food leaders in Atlanta, Athens, Southwest Georgia and Savannah](https://gafarmandfood.org/docs/Growing-Together-Summary-Report.pdf). Statewide summary report, Georgia Farm & Food Initiative. · [Regional and audience briefs](https://gafarmandfood.org/resources)
+* Burchfield, E., Rissing, A., Jackson-Smith, D., Basche, A., Desai, K., Rathore, L., McWherter, B., Kumar, K. (2026). [Creating desirable agricultural land system futures through Grounded Agri-Futuring](https://doi.org/10.5194/ls-2026-11). Preprint, open for discussion.
+* NSF Thriving Future Cropscapes (2026). [Crop map and state reports](https://www.thrivingfuturecropscapes.org/future-projections): where 13 major crops could be grown across the Central and Eastern US today and by 2050, with one-page reports for 37 states.
 * Burchfield, E., Nelson, K. (2023). [County-level estimates of landscape complexity and configuration in the coterminous US](https://doi.org/10.15482/USDA.ADC/1529163). Dataset, USDA Ag Data Commons.

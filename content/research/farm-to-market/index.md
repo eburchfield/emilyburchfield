@@ -9,13 +9,34 @@ image_position: "center 88%"  # keep the road in view when the photo is cropped
 header_anchor: "Bottom"  # same, for the page header
 aliases: ["/project/livelihoods/"]
 tags: ["Livelihoods", "Georgia"]
+project_link: "https://gafarmandfood.org/resources"
+project_link_text: "All briefs on gafarmandfood.org"
+project: "Georgia Farm & Food Initiative"
+project_url: "https://gafarmandfood.org/resources"
+project_cta: "Briefs for policymakers, funders and Extension"
 ---
 
 Farmers don't choose alone. Buyers, gins, elevators, processors, lenders, crop insurance and Extension all shape what a farm can grow and sell ([Francois et al. 2025](https://doi.org/10.1007/s10460-025-10764-7)). When these options widen, farms and the places around them have somewhere new to go. We trace how they open and close, with Georgia as our home base.
 
 ## Levers for Georgia's food system
 
-Through the [Georgia Farm & Food Initiative](/research/futures-together/), farmers and food system leaders across the state are naming what it would take to keep more Georgia-grown food in Georgia and keep the farms growing it in business. The initiative will share those priorities in its own reports. Our research follows the levers that shape a farm's options (markets, infrastructure, capital, coordination and policy): where they are missing, what makes them work, and which could open new pathways for farms and the communities around them ([Magliocca et al. 2025](https://doi.org/10.1088/2976-601X/adeca9); [Francois et al. 2025](https://doi.org/10.1007/s10460-025-10764-7)).
+Through the [Georgia Farm & Food Initiative](https://gafarmandfood.org), farmers and food system leaders across the state named what it would take to keep more Georgia-grown food in Georgia and keep the farms growing it in business. _[Growing Together](/research/futures-together/)_, the Initiative's statewide report, sets out five shared priorities: stronger connections, farmer voice in policy, markets, infrastructure and capital, demand for local food, and the next generation. Our research follows the levers that shape a farm's options (markets, infrastructure, capital, coordination and policy): where they are missing, what makes them work, and which could open new pathways for farms and the communities around them ([Magliocca et al. 2025](https://doi.org/10.1088/2976-601X/adeca9); [Francois et al. 2025](https://doi.org/10.1007/s10460-025-10764-7)).
+
+## Briefs for people who can act
+
+_Growing Together_ turns those priorities into short briefs for the people who can act on them:
+
+* [The Georgia Department of Agriculture](https://gafarmandfood.org/docs/Growing-Together-Brief-Georgia-Department-of-Agriculture.pdf)
+* [State, local and federal policymakers](https://gafarmandfood.org/docs/Growing-Together-Brief-Policymakers.pdf)
+* [Funders](https://gafarmandfood.org/docs/Growing-Together-Brief-Funders.pdf)
+* [Universities and Extension](https://gafarmandfood.org/docs/Growing-Together-Brief-Universities-and-Extension.pdf)
+* [Coalitions and community partners](https://gafarmandfood.org/docs/Growing-Together-Brief-Coalitions-and-Community-Partners.pdf)
+
+The Initiative's data and policy briefs bring public data to the same questions:
+
+* [Local Food and Farms in Georgia: The Numbers](https://gafarmandfood.org/docs/GFFI_Data_Brief_Georgia_Food_for_Georgia_Families.pdf) (data brief, November 2026)
+* [Organic Agriculture in Georgia](https://gafarmandfood.org/docs/GFFI_Brief_Organic_Agriculture_in_Georgia_2026.pdf) (data brief, November 2026)
+* [Specialty Crop Block Grants in Georgia](https://gafarmandfood.org/docs/GFFI_Brief_Specialty_Crop_Block_Grants_in_Georgia_2026.pdf) (policy brief, November 2026)
 
 ## Publications
 

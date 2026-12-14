@@ -1,6 +1,7 @@
 ---
 title: "Join us"
 aliases: ["/diversity/"]
+prose_class: "compact"  # tighter line and paragraph spacing
 lede: "We welcome curious people who want to work where data, farming and communities meet."
 description: "How to join the FACES Research Group at Emory University: PhD study through the ESS program, undergraduate research, postdoc positions, and partnering with us."
 ---
@@ -36,7 +37,7 @@ All postdoc positions in the research group are currently filled.
 
 ## Farmers, Extension and partner organizations {#partners}
 
-We work with farmers, Extension agents, farm organizations and agencies in Georgia and beyond. If you'd like to share what you're seeing on the ground, host a conversation, or use our data, email Dr. Burchfield at [emily.burchfield@emory.edu](mailto:emily.burchfield@emory.edu).
+We work with farmers, Extension agents, farm organizations and agencies in Georgia and beyond. In Georgia, the [Georgia Farm & Food Initiative](https://gafarmandfood.org/get-involved) is the easiest way in: it connects farmers, organizations and researchers across the state. If you'd like to share what you're seeing on the ground, host a conversation, or use our data, email Dr. Burchfield at [emily.burchfield@emory.edu](mailto:emily.burchfield@emory.edu).
 
 <figure class="artwork">
 <img src="/prospective/lois-chang-artwork.jpg" width="1073" height="796" loading="lazy" alt="Six hand-drawn panels: hands over tomatoes, 'Food is a human right'; a monarch butterfly over wildflowers, 'Biodiversity matters'; a raised fist painted as the Earth, 'Environmental justice is social justice'; a microscope by an open window, 'Science should be open'; a raised Black fist, 'Black Lives Matter'; the Statue of Liberty, 'Immigrants are welcome'.">
