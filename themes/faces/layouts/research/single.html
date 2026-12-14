@@ -3,7 +3,7 @@
 <div class="wrap">
   <article class="prose">
     {{/* Optional project logo and team photo: drop logo.* and team.* into this page's folder. */}}
-    {{ with .Resources.GetMatch "logo.*" }}
+    {{ with and (not .Params.hide_logo) (.Resources.GetMatch "logo.*") }}
       <a href="{{ $.Params.project_link | default "#" }}"><img src="{{ .RelPermalink }}" alt="{{ $.Title }} project logo" style="max-height: 120px; width: auto; margin: 0 0 24px; border-radius: 0"></a>
     {{ end }}
     {{ .Content }}

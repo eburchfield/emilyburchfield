@@ -9,6 +9,7 @@ aliases: ["/project/cropscapes/"]
 tags: ["Future yield", "Climate Change", "Adaptation", "Projection", "CDL"]
 project_link: "https://www.thrivingfuturecropscapes.org"
 project_link_text: "Visit the NSF Thriving Future Cropscapes site"
+hide_logo: true  # NSF rules pair the project logo with the NSF logo, so it stays off this page
 project: "NSF Thriving Future Cropscapes"
 project_url: "https://www.thrivingfuturecropscapes.org/future-projections"
 project_cta: "Explore the crop map and state reports"
